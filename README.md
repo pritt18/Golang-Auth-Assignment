@@ -1,12 +1,3 @@
-Create a file named:
-
-```text
-README.md
-```
-
-inside your project folder and paste this complete content:
-
-````md
 # Golang Authentication Backend
 
 A simple backend authentication system built using Golang, Gin Framework, GORM, SQLite, JWT Authentication, and Role-Based Authorization.
